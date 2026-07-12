@@ -6,7 +6,7 @@
 - Dev/preview: `npx serve .` (or Netlify dev) — static site, no build
 - Build: none (`publish = "."`)
 - Lint/format: none defined
-- Deploy: `git push origin master` → Netlify auto-publishes (**push = production deploy** → needs `APPROVE LIVE CHANGE`)
+- Deploy: `git push origin master` → Netlify auto-publishes (**push = production deploy** → needs clear, scoped confirmation from David)
 - ⚠️ No live lead form (on-page recommender is client-side only). Avoid adding medical/diagnostic claims without approval.
 
 ## Client Info
